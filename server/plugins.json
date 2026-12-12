@@ -1,0 +1,13 @@
+{
+  "name": "My Web Plugin Server",
+  "version": "1.0.0",
+  "plugins": [
+    {
+      "id": "pdf-tool",
+      "name": "PDF Helper",
+      "version": "1.0.0",
+      "description": "ব্রাউজারে PDF ফাইল প্রসেস করার প্লাগইন",
+      "entry": "./server/plugins/pdf-tool.js"
+    }
+  ]
+}
